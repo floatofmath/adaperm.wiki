@@ -10,4 +10,7 @@
 
 - get data from MSI
 - prepare prototype-simulations in a way that we can share it 
+- select subset of functions that should go into the package
+  1. minimum that we need to rerun the simulations
+  2. plus a few functions to make application to real data practical
 
